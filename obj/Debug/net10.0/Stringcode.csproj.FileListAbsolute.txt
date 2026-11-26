@@ -1,0 +1,14 @@
+C:\Users\Official Wallet\C# Journey\Stringcode\bin\Debug\net10.0\Stringcode.exe
+C:\Users\Official Wallet\C# Journey\Stringcode\bin\Debug\net10.0\Stringcode.deps.json
+C:\Users\Official Wallet\C# Journey\Stringcode\bin\Debug\net10.0\Stringcode.runtimeconfig.json
+C:\Users\Official Wallet\C# Journey\Stringcode\bin\Debug\net10.0\Stringcode.dll
+C:\Users\Official Wallet\C# Journey\Stringcode\bin\Debug\net10.0\Stringcode.pdb
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.AssemblyInfoInputs.cache
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.AssemblyInfo.cs
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.csproj.CoreCompileInputs.cache
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.dll
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\refint\Stringcode.dll
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.pdb
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.genruntimeconfig.cache
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\ref\Stringcode.dll
