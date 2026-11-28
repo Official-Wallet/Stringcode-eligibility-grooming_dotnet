@@ -12,3 +12,4 @@ C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\refint\Stringco
 C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.pdb
 C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.genruntimeconfig.cache
 C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\ref\Stringcode.dll
+C:\Users\Official Wallet\C# Journey\Stringcode\obj\Debug\net10.0\Stringcode.sourcelink.json
