@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Official Wallet\\C# Journey\\Stringcode\\Stringcode.csproj": {}
+    "C:\\Users\\Official Wallet\\C# Journey\\stringcode\\Stringcode.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Official Wallet\\C# Journey\\Stringcode\\Stringcode.csproj": {
+    "C:\\Users\\Official Wallet\\C# Journey\\stringcode\\Stringcode.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Official Wallet\\C# Journey\\Stringcode\\Stringcode.csproj",
+        "projectUniqueName": "C:\\Users\\Official Wallet\\C# Journey\\stringcode\\Stringcode.csproj",
         "projectName": "Stringcode",
-        "projectPath": "C:\\Users\\Official Wallet\\C# Journey\\Stringcode\\Stringcode.csproj",
+        "projectPath": "C:\\Users\\Official Wallet\\C# Journey\\stringcode\\Stringcode.csproj",
         "packagesPath": "C:\\Users\\Official Wallet\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Official Wallet\\C# Journey\\Stringcode\\obj\\",
+        "outputPath": "C:\\Users\\Official Wallet\\C# Journey\\stringcode\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Official Wallet\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -63,3 +63,5 @@ Console.WriteLine(Reverse_Words_In_String.reverse_string("  I love learning C#  
 
 Console.WriteLine(Valid_Palindrome.Palindrome("A man, a plan, a canal: Panama"));
 
+//Number 2
+Console.WriteLine(First_Non_Repeating_Chars.first_non_repeating_char("swiss"));
