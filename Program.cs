@@ -65,3 +65,26 @@ Console.WriteLine(Valid_Palindrome.Palindrome("A man, a plan, a canal: Panama"))
 
 //Number 2
 Console.WriteLine(First_Non_Repeating_Chars.first_non_repeating_char("swiss"));
+
+
+
+
+
+
+
+
+
+//       I00                0              \\        //       00000
+//       I   0             0  0             \\      //              00
+//       I I0  0          0 00 0             \\    //                  00
+//       I I 0  0        0 0  0 0             \\  //                 00
+//       I I  0 0       0 000000 0             ||||              00
+//       I I 0  0      0 0      0 0            ||||                 00
+//       I I0  0      0 0        0 0           ||||                    00
+//       I   0       0 0          0 0          ||||                 00
+//       I00        0 0            0 0         ||||           00000
+
+
+
+//Number 2
+Console.WriteLine(Valid_Anagram.check_validity_anagram("listen", "silent"));

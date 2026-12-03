@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Stringcode")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+402e31f068bcb4d4e9865dcf1c21d69d50f1b414")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c737f2707fca5cb8aa6fdd771ba2707f7017d2e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Stringcode")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Stringcode")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
